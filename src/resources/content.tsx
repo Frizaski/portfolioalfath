@@ -2,18 +2,18 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
-  avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
+  firstName: "Frizaski",
+  lastName: "Al Fath",
+  name: `Frizaski Al Fath`,
+  role: "UI/UX Designer | Frontend Developer | Graphic Designer",
+  avatar: "/images/avatar-new.jpg",
+  email: "frizaskii@gmail.com",
   location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  languages: ["English", "Indonesia"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter: Newsletter = {
-  display: true,
+  display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
@@ -25,25 +25,25 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/Frizaski",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/frizaskialfath",
     essential: true,
   },
   {
     name: "Instagram",
     icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
+    link: "https://www.instagram.com/frizaskii/",
     essential: false,
   },
   {
     name: "Threads",
     icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    link: "https://www.threads.com/@fathgang",
     essential: true,
   },
   {
@@ -65,10 +65,10 @@ const home: Home = {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Student</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          IPB University
         </Text>
       </Row>
     ),
@@ -76,7 +76,7 @@ const home: Home = {
   },
   subline: (
     <>
-    I'm Selene, a design engineer at <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
+    I'm Frizaski, a Software Engineering student at <Text as="span" size="xl" weight="strong">IPB University</Text>, with a strong passion for UI/UX design. <br /> and creating intuitive digital experiences.
 </>
   ),
 };
@@ -102,9 +102,10 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Frizaski is an IPB Vocational School Software Engineering student with a 
+        passion for transforming complex problems into simple, intuitive design solutions. 
+        His work focuses on digital interfaces, user experiences, and the intersection of 
+        design and technology.
       </>
     ),
   },
@@ -113,41 +114,76 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "BGEO",
+        timeframe: "2025 - Present",
+        role: "UI/UX Designer & Frontend Developer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Designed the UI/UX for CSCorp’s company profile website, 
+            focusing on a clean layout and strong brand identity.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Developed the front-end and visual design for the FotoKAN photobooth website, 
+            creating an interactive and user-friendly experience.
+          </>,
+          <>
+            Led the UI/UX design for the Operational Patrolling System,
+             a security monitoring application built to improve tracking and operational efficiency.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
+            src: "/images/projects/project-01/CSCORP.png",
+            alt: "CSCORP Project",
+            width: 16,
+            height: 9,
+          },
+          {
             src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            alt: "OPS Project",
+            width: 16,
+            height: 9,
+          },
+          {
+            src: "/images/projects/project-01/cover-01.jpg",
+            alt: "FotoKAN Project",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Manika Brownies",
+        timeframe: "2025 - Present",
+        role: "Freelance Graphic Designer",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Designed the brand logo to establish a strong and recognizable visual identity.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Created packaging box designs for all Manika Brownies products, 
+            ensuring visual consistency across the product line.
+          </>,
+          <>
+            Designed promotional posters to support marketing campaigns and brand visibility.
+          </>,
+          <>
+            Produced print-ready banners for offline promotions and events.
+          </>,
+        ],
+        images: [],
+      },
+      {
+        company: "Netcuan",
+        timeframe: "2021 - 2022",
+        role: "Founder and Runner, Graphic Designer",
+        achievements: [
+          <>
+            Creating attractive designs as promotional media.
+          </>,
+          <>
+            Fully responsible for serving more than 300+ customers.
           </>,
         ],
         images: [],
@@ -159,12 +195,8 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
+        name: "IPB University Vocational School",
         description: <>Studied software engineering.</>,
-      },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
       },
     ],
   },
@@ -175,7 +207,8 @@ const about: About = {
       {
         title: "Figma",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Designing user-centered interfaces, wireframes, high-fidelity prototypes,
+          and design systems for web and mobile applications.</>
         ),
         tags: [
           {
@@ -202,7 +235,8 @@ const about: About = {
       {
         title: "Next.js",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Building responsive and interactive web applications with a 
+          focus on clean UI implementation and performance optimization.</>
         ),
         tags: [
           {
@@ -222,6 +256,34 @@ const about: About = {
         images: [
           {
             src: "/images/projects/project-01/cover-04.jpg",
+            alt: "Project image",
+            width: 16,
+            height: 9,
+          },
+        ],
+      },
+      {
+        title: "Canva",
+        description: (
+          <>Creating visual assets for branding and promotion, including posters, 
+          banners, social media content, and presentation materials.</>
+        ),
+        tags: [
+          {
+            name: "Canva",
+            icon: "canva",
+          },
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [
+          {
+            src: "/images/projects/project-01/cover-02.jpg",
+            alt: "Project image",
+            width: 16,
+            height: 9,
+          },
+          {
+            src: "/images/projects/project-01/cover-03.jpg",
             alt: "Project image",
             width: 16,
             height: 9,
